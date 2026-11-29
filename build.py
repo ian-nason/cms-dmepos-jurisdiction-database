@@ -3,7 +3,8 @@ from pathlib import Path
 import csv,gzip,json,hashlib,shutil,datetime,time,threading,os
 import requests,duckdb
 ROOT=Path(__file__).resolve().parent
-PLAN=json.loads((ROOT/'utilization-plan.json' if (ROOT/'utilization-plan.json').exists() else ROOT.parent/'cms-registry/staging/cms-dmepos/utilization-plan.json').read_text())
+PLAN_PATH=ROOT/'utilization-plan.json' if (ROOT/'utilization-plan.json').exists() else ROOT.parent/'cms-registry/staging/cms-dmepos/utilization-plan.json'
+PLAN=json.loads(PLAN_PATH.read_text()) if PLAN_PATH.exists() else None
 RESERVE=5*1024**3
 def q(x):return '"'+x.replace('"','""')+'"'
 def dump(p,v):p.write_text(json.dumps(v,indent=2))
@@ -20,6 +21,7 @@ def api(url,params=None):
    if i==3:raise
    time.sleep(2)
 def run(family):
+ assert PLAN is not None, "Utilization builds require the frozen utilization-plan.json; non-utilization builders only import helper functions."
  root=ROOT/family;root.mkdir(exist_ok=True);sources=root/'sources';sources.mkdir(exist_ok=True)
  items=sorted([x for x in PLAN['files'] if x['family']==family],key=lambda x:-x['year'])
  dump(root/'plan.json',dict(scope=f'Complete official {family} editions CY2014–2024; Original Medicare FFS; no MA',files=items,source_catalog_sha256=PLAN['source_catalog_sha256']))

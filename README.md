@@ -51,3 +51,8 @@ Public-client tests are recorded at publication. Queries return bounded samples;
 The build uses one thread, bounded memory/spill and a 5 GiB reserve in the cloud workspace. Original source archives are retained. Reproduction uses the included builders and frozen inventories in the documented original workspace layout; no builder publishes. BACKLOG.json records remaining scope.
 
 Immutable release: https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/tree/08614eda0cf9b4a3393bd14162fe343973f7c3bf
+
+
+### Standalone source checkout
+
+Install requirements.txt and run the family-specific build_*.py script from this checkout. Frozen source inventories resolve beside the script. build.py supplies shared helpers; its utilization plan is required only when running utilization builds. Program archives are built by build_program.py followed by build_program_archive.py. Builders refresh from the inventoried official URLs; for exact past releases use the retained immutable source archives and verify source-lock hashes. The published database and original source archives are unchanged by this source-layout repair.

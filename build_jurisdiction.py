@@ -16,7 +16,7 @@ for item in inventory:
   if not backup.exists():backup.write_bytes(receipt.read_bytes())
  assert shutil.disk_usage(root).free>RESERVE+128*1024**2
  if not p.exists():
-  if url.endswith('2026-dmepos-jurisdiction-list-july.zip'):shutil.copyfile(root/'july2026.zip',p)
+  if url.endswith('2026-dmepos-jurisdiction-list-july.zip') and (root/'july2026.zip').exists():shutil.copyfile(root/'july2026.zip',p)
   else:
    r=requests.get(url,timeout=40);r.raise_for_status();assert len(r.content)<8*1024**2;p.write_bytes(r.content)
  rec=dict(**item,sha256=sha(p),archive_bytes=p.stat().st_size,tables=[],excluded_members=[],retrieved_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),row_policy='all_nonblank_records_after_header')
