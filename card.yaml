@@ -1,0 +1,34 @@
+repo: Nason/cms-dmepos-jurisdiction-database
+file: cms-dmepos-jurisdiction.duckdb
+pretty_name: CMS DMEPOS Jurisdiction Lists
+license: other
+license_name: us-government-works-cms-notices
+license_link: https://www.usa.gov/government-works
+tags: [medicare, cms, dmepos, hcpcs, jurisdiction]
+size_category: 1K<n<10K
+intro: |
+  Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by
+  the CMS Information Center, covering its listed editions from 2022 through October 2026. Source
+  edition boundaries are retained; not a claim that every calendar quarter is available.
+
+  The source grain is a source record. Code groups/ranges remain text; legacy continuation records
+  retain blank HCPCS cells and must be read with the preceding record. All nonblank records after
+  the source header are retained without joining or expanding ranges. Jurisdiction assignment does
+  not imply Medicare coverage or payment; CMS explicitly includes nonpayable codes. Deleted-code
+  dates, shared MAC jurisdiction and comments must be read with the original notes. Updated-code
+  bold styling is present only in companion workbooks where supplied, not represented by plain CSV.
+  Source ZIPs retain those workbooks. Revisions and editions overlap and are not additive.
+
+  [Official CMS source](https://www.cms.gov/medicare/enrollment-renewal/providers-suppliers/information-centers/dmepos).
+  Original ZIPs, immutable SHA256 manifests and full validation records accompany this release.
+  Independent CSV parsing was compared with all database cells; every source CSV record is
+  reconstructible from _source_rows. Companion workbooks/PDFs are retained but not automatically
+  counted as distinct data. Technical metadata/audit tables are excluded from catalog counts.
+quick_start_sql: |
+  SELECT HCPCS, DESCRIPTION, JURISDICTION
+  FROM db.jurisdiction_7dfabfac4523_1   -- October 2026 edition
+  LIMIT 5;
+footer: |
+  Preserve CMS attribution and original third-party notices; no blanket CC0 claim. No patient-level
+  restricted claims or employer data were used. Build pipeline and documentation:
+  https://github.com/ian-nason/cms-dmepos-jurisdiction-database
