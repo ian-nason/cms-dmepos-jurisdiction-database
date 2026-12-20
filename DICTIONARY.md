@@ -4,6 +4,16 @@ The source grain is a source record. Code groups/ranges remain text; legacy cont
 
 All product columns are VARCHAR; source_row preserves original CSV record position. Technical _source_rows stores the exact parsed record as a JSON array, including non-table notes. Source ZIPs retain original bytes and companion documents.
 
+## jurisdiction_7dfabfac4523_1
+
+Source member: 508-compliant-version-October_2026_DMEPOS_Jurisdiction 101526.csv
+
+Original header: ["HCPCS", "DESCRIPTION", "JURISDICTION", "COMMENT"]
+
+Storage columns: ["HCPCS", "DESCRIPTION", "JURISDICTION", "COMMENT"]
+
+Rows: 392
+
 ## jurisdiction_17155694971d_1
 
 Source member: 508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv

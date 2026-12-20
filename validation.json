@@ -1,7 +1,30 @@
 {
   "status": "passed",
-  "rows": 5732,
+  "rows": 6124,
   "tables": [
+    {
+      "table": "jurisdiction_7dfabfac4523_1",
+      "member": "508-compliant-version-October_2026_DMEPOS_Jurisdiction 101526.csv",
+      "rows": 392,
+      "source_rows": 430,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "6bb2272320a457b8cc4f57f2074eb050b13c500663a398532b47f37094505e23",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
     {
       "table": "jurisdiction_17155694971d_1",
       "member": "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",

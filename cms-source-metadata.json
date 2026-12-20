@@ -1,5 +1,45 @@
 [
   {
+    "title": "2026 October DMEPOS Jurisdiction List",
+    "url": "https://www.cms.gov/files/zip/2026-dmepos-jurisdiction-list-october.zip",
+    "sha256": "7af0452f340fb17e1210e36945c134aaa87ba9d9a0a63d1b1aac778d1163c104",
+    "archive_bytes": 50811,
+    "tables": [
+      {
+        "table": "jurisdiction_7dfabfac4523_1",
+        "member": "508-compliant-version-October_2026_DMEPOS_Jurisdiction 101526.csv",
+        "rows": 392,
+        "source_rows": 430,
+        "header_row": 7,
+        "columns": [
+          "HCPCS",
+          "DESCRIPTION",
+          "JURISDICTION",
+          "COMMENT"
+        ],
+        "original_header": [
+          "HCPCS",
+          "DESCRIPTION",
+          "JURISDICTION",
+          "COMMENT"
+        ],
+        "member_sha256": "6bb2272320a457b8cc4f57f2074eb050b13c500663a398532b47f37094505e23",
+        "encoding": "cp1252",
+        "all_cells_equal": true,
+        "all_source_rows_preserved": true
+      }
+    ],
+    "excluded_members": [
+      {
+        "member": "October_2026_DMEPOS_Jurisdiction 101526.xlsx",
+        "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+      }
+    ],
+    "retrieved_utc": "2026-12-20T17:21:06.694260+00:00",
+    "row_policy": "all_nonblank_records_after_header",
+    "status": "recognized_csv_products_validated"
+  },
+  {
     "title": "2026 July DMEPOS Jurisdiction List",
     "url": "https://www.cms.gov/files/zip/2026-dmepos-jurisdiction-list-july.zip",
     "sha256": "f5fe3dfae651882d7a724b2de025b8b29e3967049939d9c099dd50d468bb5a89",
@@ -35,7 +75,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:29.025839+00:00",
+    "retrieved_utc": "2026-12-20T17:21:07.397307+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -77,7 +117,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:29.485803+00:00",
+    "retrieved_utc": "2026-12-20T17:21:07.926875+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -119,7 +159,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:29.908993+00:00",
+    "retrieved_utc": "2026-12-20T17:21:08.575267+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -161,7 +201,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:30.522943+00:00",
+    "retrieved_utc": "2026-12-20T17:21:09.381824+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -203,7 +243,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:30.936677+00:00",
+    "retrieved_utc": "2026-12-20T17:21:10.250595+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -245,7 +285,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:31.360998+00:00",
+    "retrieved_utc": "2026-12-20T17:21:10.979827+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -287,7 +327,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:31.768288+00:00",
+    "retrieved_utc": "2026-12-20T17:21:11.917701+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -327,7 +367,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:32.182671+00:00",
+    "retrieved_utc": "2026-12-20T17:21:12.520427+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -367,7 +407,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:32.533059+00:00",
+    "retrieved_utc": "2026-12-20T17:21:13.058154+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -411,7 +451,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:33.177658+00:00",
+    "retrieved_utc": "2026-12-20T17:21:13.561952+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -451,7 +491,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:33.898668+00:00",
+    "retrieved_utc": "2026-12-20T17:21:14.114285+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -491,7 +531,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:34.333304+00:00",
+    "retrieved_utc": "2026-12-20T17:21:14.527094+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -531,7 +571,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:35.407446+00:00",
+    "retrieved_utc": "2026-12-20T17:21:15.158660+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -571,7 +611,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:36.276806+00:00",
+    "retrieved_utc": "2026-12-20T17:21:15.623696+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -611,7 +651,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:36.665454+00:00",
+    "retrieved_utc": "2026-12-20T17:21:16.188051+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   },
@@ -651,7 +691,7 @@
         "reason": "Alternate workbook/document; retained, not counted as duplicate data"
       }
     ],
-    "retrieved_utc": "2026-11-29T21:40:37.044039+00:00",
+    "retrieved_utc": "2026-12-20T17:21:16.705741+00:00",
     "row_policy": "all_nonblank_records_after_header",
     "status": "recognized_csv_products_validated"
   }

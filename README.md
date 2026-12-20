@@ -1,8 +1,8 @@
 # CMS DMEPOS Jurisdiction Lists
 
-Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by the CMS Information Center, covering its listed editions from 2022 through July 2026. Source edition boundaries are retained; not a claim that every calendar quarter is available.
+Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by the CMS Information Center, covering its listed editions from 2022 through October 2026. Source edition boundaries are retained; not a claim that every calendar quarter is available.
 
-**5,732 product rows in 16 tables.** The source grain is a source record. Code groups/ranges remain text; legacy continuation records retain blank HCPCS cells and must be read with the preceding record. All nonblank records after the source header are retained without joining or expanding ranges. Jurisdiction assignment does not imply Medicare coverage or payment; CMS explicitly includes nonpayable codes. Deleted-code dates, shared MAC jurisdiction and comments must be read with the original notes. Updated-code bold styling is present only in companion workbooks where supplied, not represented by plain CSV. Source ZIPs retain those workbooks. Revisions and editions overlap and are not additive.
+**6,124 product rows in 17 tables.** The source grain is a source record. Code groups/ranges remain text; legacy continuation records retain blank HCPCS cells and must be read with the preceding record. All nonblank records after the source header are retained without joining or expanding ranges. Jurisdiction assignment does not imply Medicare coverage or payment; CMS explicitly includes nonpayable codes. Deleted-code dates, shared MAC jurisdiction and comments must be read with the original notes. Updated-code bold styling is present only in companion workbooks where supplied, not represented by plain CSV. Source ZIPs retain those workbooks. Revisions and editions overlap and are not additive.
 
 [Official CMS source](https://www.cms.gov/medicare/enrollment-renewal/providers-suppliers/information-centers/dmepos). Original ZIPs, immutable SHA256 manifests and full validation records accompany this release. Independent CSV parsing was compared with all database cells; every source CSV record is reconstructible from _source_rows. Companion workbooks/PDFs are retained but not automatically counted as distinct data. Source table boundaries remain explicit. Technical metadata/audit tables are excluded from catalog counts.
 
@@ -31,6 +31,7 @@ Public-client tests are recorded at publication. Queries return bounded samples;
 
 | Table | Official CSV member | Rows |
 |---|---|---:|
+| `jurisdiction_7dfabfac4523_1` | 508-compliant-version-October_2026_DMEPOS_Jurisdiction 101526.csv | 392 |
 | `jurisdiction_17155694971d_1` | 508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv | 372 |
 | `jurisdiction_afda4c3c41b3_1` | 508_Version_April_2026_DMEPOS_Jurisdiction_031826.csv | 352 |
 | `jurisdiction_7f24b42e5e78_1` | 508 Version January 2026 DMEPOS Jurisdiction 121925.csv | 435 |
@@ -50,7 +51,7 @@ Public-client tests are recorded at publication. Queries return bounded samples;
 
 The build uses one thread, bounded memory/spill and a 5 GiB reserve in the cloud workspace. Original source archives are retained. Reproduction uses the included builders and frozen inventories in the documented original workspace layout; no builder publishes. BACKLOG.json records remaining scope.
 
-Immutable release: https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/tree/08614eda0cf9b4a3393bd14162fe343973f7c3bf
+Immutable release: https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/tree/a70bd21d6822b4686f0c5aab27c0971a22891f52 (previous release: https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/tree/08614eda0cf9b4a3393bd14162fe343973f7c3bf)
 
 
 ### Standalone source checkout
