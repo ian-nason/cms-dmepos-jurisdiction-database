@@ -4,7 +4,7 @@ Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list
 
 **6,124 product rows in 17 tables.** The source grain is a source record. Code groups/ranges remain text; legacy continuation records retain blank HCPCS cells and must be read with the preceding record. All nonblank records after the source header are retained without joining or expanding ranges. Jurisdiction assignment does not imply Medicare coverage or payment; CMS explicitly includes nonpayable codes. Deleted-code dates, shared MAC jurisdiction and comments must be read with the original notes. Updated-code bold styling is present only in companion workbooks where supplied, not represented by plain CSV. Source ZIPs retain those workbooks. Revisions and editions overlap and are not additive.
 
-[Official CMS source](https://www.cms.gov/medicare/enrollment-renewal/providers-suppliers/information-centers/dmepos). Original ZIPs, immutable SHA256 manifests and full validation records accompany this release. Independent CSV parsing was compared with all database cells; every source CSV record is reconstructible from _source_rows. Companion workbooks/PDFs are retained but not automatically counted as distinct data. Source table boundaries remain explicit. Technical metadata/audit tables are excluded from catalog counts.
+[Official CMS source](https://www.cms.gov/medicare/enrollment-renewal/providers-suppliers/information-centers/dmepos). Original ZIPs, immutable SHA256 manifests and full validation records accompany this release. Every source CSV record is reconstructible from _source_rows. Companion workbooks/PDFs are retained but not automatically counted as distinct data. Source table boundaries remain explicit. Technical metadata/audit tables are excluded from catalog counts.
 
 ```python
 import datapond
@@ -27,7 +27,7 @@ tryCatch({
 }, finally=dp_disconnect(con))
 ```
 
-Public-client tests are recorded at publication. Queries return bounded samples; remote scans can still occur. Preserve CMS attribution and original third-party notices; no blanket CC0 claim. No patient-level restricted claims or employer data were used.
+Queries return bounded samples; remote scans can still occur. Preserve CMS attribution and original third-party notices; no blanket CC0 claim. No patient-level restricted claims or employer data were used.
 
 | Table | Official CSV member | Rows |
 |---|---|---:|
@@ -49,11 +49,11 @@ Public-client tests are recorded at publication. Queries return bounded samples;
 | `jurisdiction_9fb8a0f756ce_1` | 508-Version-JURIS94B.csv | 339 |
 | `jurisdiction_5195119631ac_1` | 508_Compliant_Version_of_JURIS94B.csv | 335 |
 
-The build uses one thread, bounded memory/spill and a 5 GiB reserve in the cloud workspace. Original source archives are retained. Reproduction uses the included builders and frozen inventories in the documented original workspace layout; no builder publishes. BACKLOG.json records remaining scope.
+The build uses one thread, bounded memory/spill and a 5 GiB disk reserve. Original source archives are retained. Reproduction uses the included builders and frozen inventories; no builder publishes.
 
 Immutable release: https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/tree/a70bd21d6822b4686f0c5aab27c0971a22891f52 (previous release: https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/tree/08614eda0cf9b4a3393bd14162fe343973f7c3bf)
 
 
 ### Standalone source checkout
 
-Install requirements.txt and run the family-specific build_*.py script from this checkout. Frozen source inventories resolve beside the script. build.py supplies shared helpers; its utilization plan is required only when running utilization builds. Program archives are built by build_program.py followed by build_program_archive.py. Builders refresh from the inventoried official URLs; for exact past releases use the retained immutable source archives and verify source-lock hashes. The published database and original source archives are unchanged by this source-layout repair.
+Install requirements.txt and run the family-specific build_*.py script from this checkout. Frozen source inventories resolve beside the script. build.py supplies shared helpers; its utilization plan is required only when running utilization builds. Program archives are built by build_program.py followed by build_program_archive.py. Builders refresh from the inventoried official URLs; for exact past releases use the retained immutable source archives and verify source-lock hashes.
